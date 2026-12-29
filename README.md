@@ -6,6 +6,10 @@
 
 회사 코드는 공개할 수 없습니다. 기여 그래프의 대부분은 비공개 저장소의 기록입니다. 무엇을 왜 그렇게 만들었는지는 블로그에 적습니다.
 
+## 열어 볼 수 있는 코드
+
+- [excel-paste-checker](https://github.com/CodingGamePlayer/excel-paste-checker): 엑셀에서 복사한 표를 붙여 넣고 틀린 칸을 그 자리에서 고칩니다. [써 보기](https://excel-paste-checker.vercel.app)
+
 ## 지금 만드는 것
 
 - **위성 ERP**: 개발, 제조, 구매, 조달을 한 흐름으로 잇습니다. 직접 제안했고 설계와 개발을 이끌고 있습니다. [전송을 결재 뒤로 옮긴 과정](https://tech-blog-silk.vercel.app/posts/send-after-approval/)
