@@ -8,7 +8,7 @@
 
 ## 열어 볼 수 있는 코드
 
-- [excel-paste-checker](https://github.com/CodingGamePlayer/excel-paste-checker): 엑셀에서 복사한 표를 붙여 넣고 틀린 칸을 그 자리에서 고칩니다. [써 보기](https://excel-paste-checker.vercel.app)
+- [groundshift](https://github.com/CodingGamePlayer/groundshift): 결정이 바뀌면, 그 결정으로 이미 끝낸 일을 다시 사람 앞에 올려 줍니다. AI 에이전트 여럿과 일할 때 씁니다. [한국어 설명](https://github.com/CodingGamePlayer/groundshift/blob/main/README.ko.md)
 
 ## 지금 만드는 것
 
